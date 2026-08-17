@@ -1285,3 +1285,8 @@ sharethrough.com, OAW69Fon, RESELLER, d53b998a7bd4ecd2
 google.com, pub-7526285253397422, DIRECT, f08c47fec0942fa0
 google.com, pub-1254298880593605, DIRECT, f08c47fec0942fa0
 google.com, pub-8638226147800489, DIRECT, f08c47fec0942fa0
+#Premium Programmatic Demand by publisher@greedygame.com
+greedygame.com,3484122799234846,direct
+google.com,pub-1067374679252537,reseller,f08c47fec0942fa0
+google.com,pub-2749054827332983,reseller,f08c47fec0942fa0
+google.com,pub-4686405784285870,reseller,f08c47fec0942fa0
